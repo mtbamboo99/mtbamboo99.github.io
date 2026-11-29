@@ -643,6 +643,11 @@ li {
   text-align: left;
 }
 
+.event-limited-mascot-note {
+  color: #733232;
+  text-decoration: underline;
+}
+
 
 /* Event hero */
 
@@ -742,42 +747,30 @@ li {
 }
 
 
-/* Event intro + mascot */
+/* Event intro + poster */
 
 .event-intro {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 200px;
+  grid-template-columns: minmax(0, 1fr);
 
-  align-items: center;
-  gap: 30px;
+  gap: 18px;
 
   margin: 30px 0;
 }
 
-.event-mascot-preview {
+.event-poster-preview {
   text-align: center;
 }
 
-.event-mascot-image {
+.event-poster-image {
   display: block;
 
   width: 100%;
-  max-width: 120px;
+  max-width: 100%;
   height: auto;
 
   margin: 0 auto;
 }
-
-.event-mascot-link {
-  margin-top: 16px;
-
-  font-size: 0.9rem;
-}
-
-.event-mascot-link a {
-  font-weight: 600;
-}
-
 
 /* Unlock split layout */
 
@@ -1254,14 +1247,6 @@ li {
     grid-template-columns: 1fr;
 
     gap: 18px;
-  }
-
-  .event-mascot-preview {
-    order: -1;
-  }
-
-  .event-mascot-image {
-    max-width: 110px;
   }
 
   .event-unlock-grid {
